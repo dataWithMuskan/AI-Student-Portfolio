@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+
+<!DOCTYPE student SYSTEM "student.dtd">
+
+<student>
+
+    <name>Muskan Yadav</name>
+
+    <course>
+        B.Sc Data Science &amp;
+        Artificial Intelligence
+    </course>
+
+    <college>
+        Bhavans College
+    </college>
+
+    <skills>Python</skills>
+
+    <skills>SQL</skills>
+
+    <skills>HTML</skills>
+
+</student>

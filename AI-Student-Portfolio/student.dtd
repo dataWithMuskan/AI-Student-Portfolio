@@ -1,0 +1,10 @@
+<!ELEMENT student
+(name,course,college,skills+)>
+
+<!ELEMENT name (#PCDATA)>
+
+<!ELEMENT course (#PCDATA)>
+
+<!ELEMENT college (#PCDATA)>
+
+<!ELEMENT skills (#PCDATA)>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <h2 class="logo">AI Portfolio</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="tools.html">AI Tools</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Tools Section -->
+
+    <section class="tools">
+
+        <h1>JavaScript AI Tools Lab</h1>
+
+        <div class="tool-card">
+
+            <h2>Factorial Calculator</h2>
+
+            <input type="number" id="factorialInput"
+                placeholder="Enter number">
+
+            <button onclick="factorial()">
+                Calculate
+            </button>
+
+            <p id="factorialResult"></p>
+
+        </div>
+
+        <div class="tool-card">
+
+            <h2>Prime Number Checker</h2>
+
+            <input type="number" id="primeInput"
+                placeholder="Enter number">
+
+            <button onclick="checkPrime()">
+                Check
+            </button>
+
+            <p id="primeResult"></p>
+
+        </div>
+
+        <div class="tool-card">
+
+            <h2>Reverse Number</h2>
+
+            <input type="number" id="reverseInput"
+                placeholder="Enter number">
+
+            <button onclick="reverseNumber()">
+                Reverse
+            </button>
+
+            <p id="reverseResult"></p>
+
+        </div>
+
+        <div class="tool-card">
+
+            <h2>Fibonacci Generator</h2>
+
+            <input type="number" id="fibonacciInput"
+                placeholder="Enter number">
+
+            <button onclick="fibonacci()">
+                Generate
+            </button>
+
+            <p id="fibonacciResult"></p>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

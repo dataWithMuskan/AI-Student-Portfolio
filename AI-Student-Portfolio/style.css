@@ -1,0 +1,415 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right,#0f172a,#1e293b);
+    color:white;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    color:#38bdf8;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:25px;
+}
+
+.navbar ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.navbar ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    min-height:80vh;
+    padding:50px;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:50px;
+}
+
+.hero-text span{
+    color:#38bdf8;
+}
+
+.hero-text h2{
+    margin-top:10px;
+}
+
+.hero-text p{
+    margin-top:20px;
+    line-height:28px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+.hero-image img{
+    width:300px;
+    border-radius:50%;
+}
+
+/* Skills */
+
+.skills{
+    text-align:center;
+    padding:50px;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    width:250px;
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Media */
+
+.media{
+    text-align:center;
+    padding:50px;
+}
+/* ABOUT PAGE */
+
+.about-section{
+    text-align:center;
+    padding:60px;
+}
+
+.about-section h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.about-section p{
+    width:70%;
+    margin:auto;
+    line-height:30px;
+    font-size:18px;
+}
+
+.skills-list{
+    text-align:center;
+    padding:50px;
+}
+
+.skills-list ul,
+.skills-list ol{
+    width:300px;
+    margin:20px auto;
+    text-align:left;
+    line-height:35px;
+}
+
+.table-section{
+    text-align:center;
+    padding:60px;
+}
+
+table{
+    margin:auto;
+    width:80%;
+    border-collapse:collapse;
+    background:rgba(255,255,255,0.1);
+    border-radius:15px;
+    overflow:hidden;
+}
+
+th,td{
+    border:1px solid white;
+    padding:18px;
+}
+
+th{
+    background:#38bdf8;
+}
+/* DASHBOARD PAGE */
+
+.dashboard{
+    text-align:center;
+    padding:60px;
+}
+
+.dashboard h1{
+    font-size:45px;
+    margin-bottom:40px;
+}
+
+.dashboard-cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.dashboard-card{
+    width:250px;
+    padding:30px;
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-10px);
+}
+
+.progress-section{
+    text-align:center;
+    padding:50px;
+}
+
+.progress-box{
+    width:70%;
+    margin:auto;
+}
+
+.progress{
+    background:#ddd;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.python,
+.sql,
+.htmlcss,
+.js{
+    text-align:center;
+    padding:10px;
+    border-radius:20px;
+    color:white;
+}
+
+.python{
+    width:70%;
+    background:#38bdf8;
+}
+
+.sql{
+    width:60%;
+    background:#38bdf8;
+}
+
+.htmlcss{
+    width:80%;
+    background:#38bdf8;
+}
+
+.js{
+    width:50%;
+    background:#38bdf8;
+}
+
+.quote-section{
+    text-align:center;
+    padding:60px;
+}
+
+blockquote{
+    font-size:25px;
+    font-style:italic;
+}
+/* TOOLS PAGE */
+
+.tools{
+    text-align:center;
+    padding:50px;
+}
+
+.tools h1{
+    margin-bottom:40px;
+    font-size:45px;
+}
+
+.tool-card{
+    width:400px;
+    margin:30px auto;
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+}
+
+.tool-card input{
+    width:80%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:10px;
+}
+
+.tool-card button{
+    padding:12px 20px;
+    margin-top:15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.tool-card p{
+    margin-top:15px;
+    font-size:20px;
+}
+/* PROJECT PAGE */
+
+.projects{
+    text-align:center;
+    padding:60px;
+}
+
+.projects h1{
+    font-size:45px;
+    margin-bottom:40px;
+}
+
+.project-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.project-card{
+    width:300px;
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+/* CONTACT PAGE */
+
+.contact{
+    text-align:center;
+    padding:60px;
+}
+
+.contact h1{
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+.contact-box{
+    width:400px;
+    margin:auto;
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+}
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+}
+
+.contact-box button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#messageResult{
+    margin-top:20px;
+}
+/* QUOTE BUTTON */
+
+/* QUOTE SECTION */
+
+.quote-section{
+    text-align:center;
+    padding:60px;
+}
+
+.quote-section h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.quote-section button{
+    padding:12px 25px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+#quoteText{
+    width:60%;
+    margin:auto;
+    padding:20px;
+
+    background:#38bdf8;
+    color:#0f172a;
+
+    border-radius:20px;
+
+    font-size:26px;
+    font-weight:bold;
+    font-style:italic;
+
+    box-shadow:0px 4px 20px rgba(56,189,248,0.5);
+
+    transition:0.4s;
+}}
